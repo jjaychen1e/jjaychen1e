@@ -28,45 +28,45 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 18 hrs 5 mins       ████████░░░░░░░░░░░░░░░░░   33.67 % 
-TypeScript               9 hrs 45 mins       █████░░░░░░░░░░░░░░░░░░░░   18.17 % 
-JSON                     6 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.90 % 
-Other                    5 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
-JavaScript               2 hrs 57 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.50 % 
+Markdown                 19 hrs 55 mins      ██████████░░░░░░░░░░░░░░░   38.45 % 
+TypeScript               7 hrs 29 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.46 % 
+JSON                     6 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.18 % 
+Other                    5 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.98 % 
+JavaScript               2 hrs 59 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
 
 🔥 Editors: 
-Claude Code              53 hrs 43 mins      █████████████████████████   100.00 % 
+Claude Code              51 hrs 49 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      53 hrs 43 mins      █████████████████████████   100.00 % 
+Mac                      51 hrs 49 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 53 hrs 43 mins (100.0%)
+⏱ AI Coding Time: 51 hrs 49 mins (100.0%)
 
-✍️ 56,853 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 51,500 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 152,458,049 Input Tokens, 10,370,726 Output Tokens
+🔤 138,146,936 Input Tokens, 9,536,454 Output Tokens
 
-💵 $4968.33 Estimated AI Cost This Week
+💵 $4443.47 Estimated AI Cost This Week
 
-🧠 160 AI Sessions, 1089 AI Prompts
+🧠 170 AI Sessions, 1064 AI Prompts
 
-Neon                     56,279 lines        ████████████████████████░   94.44 % 
-Hydrogen                 2,894 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   04.86 % 
-Astra                    321 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
-Fable                    98 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+Neon                     50,001 lines        ███████████████████████░░   93.58 % 
+Hydrogen                 3,010 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
+Astra                    321 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
+Fable                    98 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,756 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📚 Verbose Prompter — average 2,811 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 01/12/2026 06:24:15 UTC
+ Last Updated on 02/12/2026 13:33:14 UTC
 <!--END_SECTION:waka-->
