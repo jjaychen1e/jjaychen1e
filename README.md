@@ -16,9 +16,9 @@ Here are some ideas to get you started:
 -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C715%20hrs%2037%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C739%20hrs%2022%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C046%20hrs%2040%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C070%20hrs%2042%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-6-blue?style=flat)
 
@@ -28,46 +28,46 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 35 hrs 46 mins      ███████████░░░░░░░░░░░░░░   44.68 % 
-TypeScript               9 hrs 9 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
-Other                    8 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
-JSON                     7 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
-JavaScript               4 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
+Markdown                 39 hrs 12 mins      ████████████░░░░░░░░░░░░░   49.09 % 
+TypeScript               7 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.86 % 
+JSON                     7 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.72 % 
+Other                    7 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
+Text                     4 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.49 % 
 
 🔥 Editors: 
-Claude Code              79 hrs 58 mins      █████████████████████████   99.86 % 
-Grok                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Claude Code              79 hrs 3 mins       █████████████████████████   98.99 % 
+Grok                     48 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
 
 💻 Operating System: 
-Mac                      80 hrs 4 mins       █████████████████████████   100.00 % 
+Mac                      79 hrs 51 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 80 hrs 4 mins (100.0%)
+⏱ AI Coding Time: 79 hrs 51 mins (100.0%)
 
-✍️ 95,346 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 66,731 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 725,354,336 Input Tokens, 10,156,216 Output Tokens
+🔤 784,748,089 Input Tokens, 8,814,588 Output Tokens
 
-💵 $3795.64 Estimated AI Cost This Week
+💵 $2576.12 Estimated AI Cost This Week
 
-🧠 306 AI Sessions, 1800 AI Prompts
+🧠 307 AI Sessions, 1784 AI Prompts
 
-Neon                     75,843 lines        ████████████████████████░   96.44 % 
-Hydrogen                 1,420 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
-Kimi                     1,377 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
+Neon                     44,448 lines        ████████████████████████░   94.43 % 
+Kimi                     1,377 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   02.93 % 
+Hydrogen                 1,242 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
 Gemini                   5 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 Astra                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 5,576 characters per prompt
+📚 Verbose Prompter — average 5,590 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 10/12/2026 06:05:23 UTC
+ Last Updated on 11/12/2026 07:54:59 UTC
 <!--END_SECTION:waka-->
