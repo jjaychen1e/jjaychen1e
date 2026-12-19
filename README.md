@@ -28,45 +28,40 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 10 hrs 3 mins       ███████████░░░░░░░░░░░░░░   42.92 % 
-Other                    5 hrs 48 mins       ██████░░░░░░░░░░░░░░░░░░░   24.76 % 
-JSON                     2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
-Python                   1 hr 35 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
-Bash                     1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.52 % 
+Markdown                 7 hrs 53 mins       █████████████░░░░░░░░░░░░   53.01 % 
+Other                    2 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.47 % 
+JSON                     1 hr 33 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.50 % 
+Python                   1 hr 10 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
+Bash                     1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
 
 🔥 Editors: 
-Claude Code              21 hrs 22 mins      ███████████████████████░░   91.16 % 
-Cursor                   1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.24 % 
-Unknown Editor           18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
-Cursor Agent             17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
-Grok                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Claude Code              14 hrs 52 mins      █████████████████████████   99.98 % 
+Grok                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 💻 Operating System: 
-Mac                      23 hrs 26 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 53 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 26 mins (100.0%)
+⏱ AI Coding Time: 14 hrs 53 mins (100.0%)
 
-✍️ 10,175 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,128 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 200,506,313 Input Tokens, 591,710 Output Tokens
+🔤 125,054,463 Input Tokens, 486,505 Output Tokens
 
-💵 $232.04 Estimated AI Cost This Week
+💵 $0.00 Estimated AI Cost This Week
 
-🧠 47 AI Sessions, 198 AI Prompts
-
-Gemini                   6,110 lines         █████████████████████████   100.00 % 
+🧠 32 AI Sessions, 149 AI Prompts
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,161 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📚 Verbose Prompter — average 3,315 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 18/12/2026 20:18:18 UTC
+ Last Updated on 19/12/2026 19:29:59 UTC
 <!--END_SECTION:waka-->
